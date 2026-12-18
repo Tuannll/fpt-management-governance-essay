@@ -7,7 +7,7 @@
 [![LaTeX](https://img.shields.io/badge/LaTeX-2e-008080?logo=latex&logoColor=white)](https://www.latex-project.org/)
 [![Build PDF](https://github.com/Tuannll/fpt-management-governance-essay/actions/workflows/build-pdf.yml/badge.svg)](https://github.com/Tuannll/fpt-management-governance-essay/actions/workflows/build-pdf.yml)
 [![View PDF](https://img.shields.io/badge/PDF-Xem_Online-red.svg)](https://github.com/Tuannll/fpt-management-governance-essay/blob/pdf/main.pdf)
-[![Status](https://img.shields.io/badge/Status-In_Progress-orange.svg)]()
+[![Status](https://img.shields.io/badge/Status-Completed-brightgreen.svg)]()
 [![Team](https://img.shields.io/badge/Team-2_Members-blue.svg)]()
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -26,11 +26,11 @@ Nội dung tiểu luận bám sát yêu cầu chương trình môn "Khoa học Q
 
 | Phần | Chủ đề | Nội dung cốt lõi |
 |---|---|---|
-| **Phần 1** | Tổng quan về Tập đoàn FPT | Lịch sử hình thành, các khối ngành (FPT Software, Telecom, IS, Education), sứ mệnh & giá trị cốt lõi. |
-| **Phần 2** | Thực trạng hoạt động Quản lý | Sơ đồ cơ cấu tổ chức, vai trò TGĐ & các Phó TGĐ, cơ chế phối hợp mẹ - con, các điểm nghẽn vận hành và giải pháp cải thiện. |
-| **Phần 3** | Thực trạng hoạt động Quản trị | Cơ cấu quản trị (ĐHĐCĐ, HĐQT, BKS), phân định ranh giới Quản trị vs Quản lý, đối chiếu chuẩn mực CG Code & OECD. |
-| **Phần 4** | Tác động của AI đến Quản lý & Quản trị | Chiến lược AI Factory, tối ưu hiệu suất vận hành (đo lường năng suất, tự động hóa), hỗ trợ ra quyết định chiến lược, thách thức an ninh & đạo đức AI. |
-| **Phần 5** | Kết luận và Kiến nghị | Tổng kết bài học kinh nghiệm về quản lý và quản trị cho doanh nghiệp Việt Nam. |
+| **Phần Mở đầu** | Mở đầu, Lời cảm ơn & Danh mục | Lời cảm ơn, Mục lục, Danh mục bảng biểu/hình ảnh, Từ viết tắt, Lý do, Mục tiêu, Phương pháp, Phạm vi & Kết cấu. |
+| **Chương 1** | Cơ sở lý luận | Khái niệm tổ chức, quản lý, quản trị công ty, phân biệt Quản trị vs Quản lý, mô hình cơ cấu tổ chức, 4 chức năng quản lý, OECD & Vietnam CG Code. |
+| **Chương 2** | Thực trạng tại Công ty Cổ phần FPT | Tổng quan FPT, cơ cấu sở hữu (7 công ty con, 3 liên kết), bộ máy quản trị (ĐHĐCĐ, HĐQT, BKS), bộ máy quản lý 7 cấp, mô hình Mẹ -- Con kết hợp Ma trận, tác động AI & Đánh giá chung. |
+| **Chương 3** | Đề xuất giải pháp | Định hướng DC5 đến 2030, 5 nhóm giải pháp nâng cao hiệu quả quản trị & quản lý, lộ trình thực hiện và kiến nghị. |
+| **Kết luận & Phụ lục** | Kết luận, Tài liệu tham khảo & Phụ lục | Tổng kết nghiên cứu, 9 tài liệu tham khảo, Phụ lục 1 (mốc lịch sử 1988--2026) và Phụ lục 2 (nhân sự chủ chốt). |
 
 ---
 
@@ -68,12 +68,11 @@ pdflatex -synctex=1 -interaction=nonstopmode main.tex
 ├── references.bib     # Danh mục tài liệu tham khảo BibTeX
 ├── figures/           # Chứa sơ đồ tổ chức, hình ảnh minh họa
 ├── chapters/          # Các chương nội dung dạng mô-đun
-│   ├── 00_loi_mo_dau.tex
-│   ├── 01_tong_quan_fpt.tex
-│   ├── 02_thuc_trang_quan_ly.tex
-│   ├── 03_thuc_trang_quan_tri.tex
-│   ├── 04_tac_dong_ai.tex
-│   └── 05_ket_luan.tex
+│   ├── 00_phan_mo_dau.tex
+│   ├── 01_co_so_ly_luan.tex
+│   ├── 02_thuc_trang_fpt.tex
+│   ├── 03_giai_phap.tex
+│   └── 04_ket_luan_phu_luc.tex
 ├── .gitignore         # Bộ lọc bỏ qua file rác sinh ra khi biên dịch LaTeX
 ├── README.md          # Tài liệu dự án (Tiếng Anh)
 └── README.vi.md       # Tài liệu dự án (Tiếng Việt)

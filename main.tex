@@ -17,6 +17,8 @@
 \usepackage{array}
 \usepackage{longtable}
 \usepackage{enumitem}
+\usepackage{float}
+\usepackage{caption}
 
 % --- Định dạng tiêu đề & mục lục ---
 \usepackage{titlesec}
@@ -32,6 +34,12 @@
 % --- Tạo khung trang bìa đôi chuẩn Bộ GD&ĐT ---
 \usepackage{tikz}
 \usetikzlibrary{calc}
+
+\renewcommand{\listtablename}{DANH MỤC BẢNG BIỂU}
+\renewcommand{\listfigurename}{DANH MỤC HÌNH ẢNH, SƠ ĐỒ}
+\renewcommand{\contentsname}{MỤC LỤC}
+\counterwithin{table}{section}
+\counterwithin{figure}{section}
 
 \begin{document}
 
@@ -50,64 +58,43 @@
     \textbf{\large TRƯỜNG ĐẠI HỌC XÂY DỰNG HÀ NỘI}\\[0.2cm]
     \textbf{\large KHOA CÔNG NGHỆ THÔNG TIN}\\[0.6cm]
 
-    \includegraphics[width=2.8cm]{figures/LogoHUCE.jpg}\\[0.8cm]
+    \includegraphics[width=2.6cm]{figures/logo_huce.png}\\[0.6cm]
 
-    \textbf{\Large BÀI TIỂU LUẬN}\\[0.3cm]
-    \textbf{\LARGE MÔN HỌC: KHOA HỌC QUẢN LÝ VÀ QUẢN TRỊ}\\[0.8cm]
+    \textbf{\Large TIỂU LUẬN KHOA HỌC QUẢN LÝ VÀ QUẢN TRỊ}\\[0.8cm]
 
     \rule{0.85\textwidth}{0.6pt}\\[0.4cm]
     {\Large \bfseries ĐỀ TÀI:}\\[0.3cm]
-    {\LARGE \bfseries TÌM HIỂU VỀ CÔNG TY CỔ PHẦN FPT}\\[0.2cm]
-    {\large \bfseries THỰC TRẠNG HOẠT ĐỘNG QUẢN TRỊ, QUẢN LÝ VÀ TÁC ĐỘNG CỦA TRÍ TUỆ NHÂN TẠO (AI)}\\[0.4cm]
+    {\LARGE \bfseries TÌM HIỂU VỀ CÔNG TY CỔ PHẦN FPT:}\\[0.25cm]
+    {\large \bfseries HOẠT ĐỘNG QUẢN TRỊ, QUẢN LÝ VÀ TÁC ĐỘNG CỦA TRÍ TUỆ NHÂN TẠO (AI)}\\[0.4cm]
     \rule{0.85\textwidth}{0.6pt}\\[1.2cm]
 
     \begin{table}[h]
     \centering
     \begin{tabular}{rll}
-        \textbf{Giảng viên hướng dẫn:} & Cô Vũ Kim Yến & \\
-        \textbf{Nhóm sinh viên thực hiện:} & Nguyễn Việt Tuấn Anh & -- MSSV: 0204068 \\
-                                           & Võ Nguyễn Anh Kiệt & -- MSSV: 0209968 \\
-        \textbf{Lớp quản lý / Học phần:}   & 68CS2 & \\
-        \textbf{Đơn vị nghiên cứu:}        & Công ty Cổ phần FPT &
+        \textbf{Giáo viên hướng dẫn:} & Cô Vũ Kim Yến & \\
+        \textbf{Nhóm sinh viên:}      & Nguyễn Việt Tuấn Anh & (MSSV: 0204068) \\
+                                      & Võ Nguyễn Anh Kiệt    & (MSSV: 0209968) \\
+        \textbf{Lớp:}                 & 68CS2 & \\
+        \textbf{Đơn vị nghiên cứu:}   & Công ty Cổ phần FPT &
     \end{tabular}
     \end{table}
 
     \vfill
-    \textbf{Hà Nội, Tháng 11/2026}
+    \textbf{Hà Nội, tháng 11/2026}
 \end{center}
 \end{titlepage}
 
-% ==================== MỤC LỤC ====================
-\newpage
-\tableofcontents
-\newpage
+% ==================== LỜI CẢM ƠN & MỤC LỤC ====================
+\input{chapters/00_phan_mo_dau.tex}
 
-% ==================== NỘI DUNG CHÍNH (MODULAR) ====================
-\input{chapters/00_loi_mo_dau.tex}
+% ==================== NỘI DUNG CHÍNH ====================
 \newpage
-\input{chapters/01_tong_quan_fpt.tex}
+\input{chapters/01_co_so_ly_luan.tex}
 \newpage
-\input{chapters/02_thuc_trang_quan_tri.tex}
+\input{chapters/02_thuc_trang_fpt.tex}
 \newpage
-\input{chapters/03_thuc_trang_quan_ly.tex}
+\input{chapters/03_giai_phap.tex}
 \newpage
-\input{chapters/04_tac_dong_ai.tex}
-\newpage
-\input{chapters/05_danh_gia_va_giai_phap.tex}
-\newpage
-\input{chapters/06_ket_luan.tex}
-
-\newpage
-\section*{TÀI LIỆU THAM KHẢO}
-\addcontentsline{toc}{section}{TÀI LIỆU THAM KHẢO}
-\begin{enumerate}
-    \item Báo cáo thường niên Công ty Cổ phần FPT (các năm 2022, 2023, 2024, 2025).
-    \item Báo cáo tình hình quản trị công ty Công ty Cổ phần FPT (2024, 2025).
-    \item Giáo trình Khoa học Quản lý \& Quản trị học, Nhà xuất bản Đại học Quốc gia Hà Nội.
-    \item Luật Doanh nghiệp số 59/2020/QH14 và các nghị định hướng dẫn thi hành.
-    \item Bộ nguyên tắc Quản trị Công ty theo thông lệ tốt nhất tại Việt Nam (Ủy ban Chứng khoán Nhà nước và Tổ chức Tài chính Quốc tế IFC).
-    \item OECD Guidelines on Corporate Governance of State-Owned and Public Enterprises.
-    \item Website chính thức Công ty Cổ phần FPT: \url{https://fpt.com}.
-\end{enumerate}
+\input{chapters/04_ket_luan_phu_luc.tex}
 
 \end{document}

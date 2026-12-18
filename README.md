@@ -7,7 +7,7 @@
 [![LaTeX](https://img.shields.io/badge/LaTeX-2e-008080?logo=latex&logoColor=white)](https://www.latex-project.org/)
 [![Build PDF](https://github.com/Tuannll/fpt-management-governance-essay/actions/workflows/build-pdf.yml/badge.svg)](https://github.com/Tuannll/fpt-management-governance-essay/actions/workflows/build-pdf.yml)
 [![View PDF](https://img.shields.io/badge/PDF-View_Online-red.svg)](https://github.com/Tuannll/fpt-management-governance-essay/blob/pdf/main.pdf)
-[![Status](https://img.shields.io/badge/Status-In_Progress-orange.svg)]()
+[![Status](https://img.shields.io/badge/Status-Completed-brightgreen.svg)]()
 [![Team](https://img.shields.io/badge/Team-2_Members-blue.svg)]()
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -26,11 +26,11 @@ The essay follows standard university requirements for the "Management Science &
 
 | Section | Topic | Core Contents |
 |---|---|---|
-| **Part 1** | Overview of FPT Corporation | History, business units (FPT Software, Telecom, IS, Education), mission & core values. |
-| **Part 2** | Operational Management | Management chart, CEO & Deputy CEOs, parent-subsidiary coordination, operational bottlenecks, proposed improvements. |
-| **Part 3** | Corporate Governance | Governance structure (General Meeting of Shareholders, Board of Directors, Supervisory Board), governance vs. management distinction, CG Code & OECD compliance. |
-| **Part 4** | AI Impact on Governance & Management | AI Factory, operational efficiency (productivity tracking, automation), strategic decision-making support, cybersecurity & ethical risks. |
-| **Part 5** | Conclusion & Recommendations | Summary and governance lessons for Vietnamese enterprises. |
+| **Introduction** | Acknowledgements, Lists & Intro | Acknowledgements, TOC, List of Tables/Figures, Abbreviations, Rationale, Objectives, Methodology, Scope & Structure. |
+| **Chapter 1** | Theoretical Framework | Concepts of organization, management, corporate governance, Governance vs. Management distinction, organizational structures, 4 management functions, OECD & Vietnam CG Code. |
+| **Chapter 2** | Current State at FPT Corporation | FPT overview, ownership structure (7 subsidiaries, 3 associates), governance body (GMS, BOD, BOS), 7-tier management, Holding/SBU + Matrix model, AI impact & Evaluation. |
+| **Chapter 3** | Proposed Solutions | DC5 vision to 2030, 5 solution groups for governance & management improvement, implementation roadmap & recommendations. |
+| **Conclusion & Appendices** | Conclusion, References & Appendices | Key conclusions, 9 references, Appendix 1 (1988--2026 milestones) & Appendix 2 (key leadership directory). |
 
 ---
 
@@ -68,12 +68,11 @@ pdflatex -synctex=1 -interaction=nonstopmode main.tex
 ├── references.bib     # Bibliography file
 ├── figures/           # Organization charts, diagrams, and figures
 ├── chapters/          # Individual modular chapters
-│   ├── 00_loi_mo_dau.tex
-│   ├── 01_tong_quan_fpt.tex
-│   ├── 02_thuc_trang_quan_ly.tex
-│   ├── 03_thuc_trang_quan_tri.tex
-│   ├── 04_tac_dong_ai.tex
-│   └── 05_ket_luan.tex
+│   ├── 00_phan_mo_dau.tex
+│   ├── 01_co_so_ly_luan.tex
+│   ├── 02_thuc_trang_fpt.tex
+│   ├── 03_giai_phap.tex
+│   └── 04_ket_luan_phu_luc.tex
 ├── .gitignore         # LaTeX build artifact exclusions
 ├── README.md          # Project documentation (English)
 └── README.vi.md       # Project documentation (Tiếng Việt)
